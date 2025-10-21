@@ -1,0 +1,174 @@
+/* Общие настройки */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f9fafb;
+    color: #333;
+    margin: 0;
+    padding: 40px 20px 60px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Заголовок */
+h2 {
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Форма оформления */
+form {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 900px;
+    box-sizing: border-box;
+}
+
+/* Выбор населённого пункта и улицы */
+label {
+    font-weight: 600;
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+    cursor: pointer;
+}
+
+select:focus {
+    border-color: #27ae60;
+    outline: none;
+    box-shadow: 0 0 8px rgba(39, 174, 96, 0.3);
+}
+
+/* Сетка товаров */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(220px,1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+/* Карточка товара */
+.product-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.15);
+}
+
+/* Изображение товара */
+.product-card img {
+    max-width: 140px;
+    margin: 0 auto 15px;
+    border-radius: 8px;
+    object-fit: contain;
+    height: 120px;
+}
+
+/* Название */
+.product-card .name {
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+/* Цена */
+.product-card .price {
+    font-size: 1rem;
+    color: #27ae60;
+    margin-bottom: 15px;
+}
+
+/* Количество */
+.product-card input[type="number"] {
+    width: 70px;
+    padding: 8px 10px;
+    font-size: 1rem;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    text-align: center;
+    transition: border-color 0.3s ease;
+}
+
+.product-card input[type="number"]:focus {
+    border-color: #27ae60;
+    outline: none;
+    box-shadow: 0 0 6px rgba(39, 174, 96, 0.4);
+}
+
+/* Кнопка отправки */
+button[type="submit"] {
+    margin-top: 35px;
+    background-color: #27ae60;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.2rem;
+    padding: 14px 0;
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #219150;
+}
+
+/* Сообщения об ошибках и успехе */
+.message {
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.message.error {
+    color: #e74c3c;
+}
+
+.message.success {
+    color: #27ae60;
+}
+
+/* Адаптив */
+@media (max-width: 480px) {
+    form {
+        padding: 20px 25px;
+    }
+    .products-grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 18px;
+    }
+    .product-card img {
+        height: 100px;
+    }
+    button[type="submit"] {
+        font-size: 1rem;
+    }
+}

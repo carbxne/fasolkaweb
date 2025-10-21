@@ -1,0 +1,100 @@
+body.admin-body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    margin: 0;
+    min-height: 100vh;
+    padding-top: 90px;
+    padding-bottom: 30px;
+}
+
+/* Назад кнопка */
+.green-back-button {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1000;
+    text-decoration: none;
+    background-color: #27ae60;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease;
+}
+.green-back-button:hover {
+    background-color: #219150;
+}
+
+/* Контейнер заказов */
+.orders-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Карточка заказа */
+.order-card {
+    border: 1px solid #ccc;
+    background: #fff;
+    padding: 15px 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Разметка строки */
+.order-line {
+    margin: 6px 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+.order-line b {
+    min-width: 110px;
+    font-weight: 600;
+}
+.order-line span {
+    flex: 1;
+    word-break: break-word;
+}
+
+/* Форма в карточке */
+.order-card form {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.order-card select,
+.order-card button {
+    padding: 6px 10px;
+    border-radius: 4px;
+    border: 1.8px solid #ddd;
+    font-size: 14px;
+}
+
+.order-card button {
+    background-color: #27ae60;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.order-card button:hover {
+    background-color: #219150;
+}
+
+/* Ссылка удалить */
+.order-card a {
+    color: #e74c3c;
+    text-decoration: none;
+    font-weight: 600;
+}
+.order-card a:hover {
+    text-decoration: underline;
+}
